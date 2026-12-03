@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="İstanbul Esenyurt Üniversitesi Bilgisayar Mühendisliği öğrencisi kişisel web sayfası.">
+    <title>Abdullah Dülger</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Saf CSS mobil menü kontrolü -->
+    <input type="checkbox" id="menu-toggle" class="sr-only" aria-label="Menüyü aç veya kapat">
+
+    <div class="site-wrapper">
+        <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+        <!-- Üst Menü -->
+        <header class="masthead">
+            <div class="container nav-bar">
+                <a href="#anasayfa" class="logo">
+                    <span class="logo-name">Abdullah Dülger</span>
+                </a>
+
+                <label for="menu-toggle" class="burger" aria-label="Menüyü aç/kapat">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <nav class="main-nav" aria-label="Ana menü">
+                    <ul class="nav-list">
+                        <li><a href="#anasayfa">Ana Sayfa</a></li>
+
+                        <li class="has-dropdown">
+                            <a href="#hakkimda" class="dropdown-trigger">
+                                Hakkımda <span class="caret" aria-hidden="true">&#9662;</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#hakkimda">Genel Bilgi</a></li>
+                                <li><a href="#egitimlerim">Eğitim</a></li>
+                                <li><a href="#ilgi-alanlarim">İlgi Alanları</a></li>
+                                <li><a href="#hobilerim">Hobiler</a></li>
+                            </ul>
+                        </li>
+
+                        <li><a href="#egitimlerim">Eğitim</a></li>
+                        <li><a href="#ilgi-alanlarim">İlgi Alanları</a></li>
+                        <li><a href="#hobilerim">Hobiler</a></li>
+                        <li><a href="#calismalarim">Projeler</a></li>
+                        <li><a href="#iletisim" class="nav-contact">İletişim</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main id="icerik">
+            <!-- 1. Giriş Bölümü -->
+            <section id="anasayfa" class="hero">
+                <div class="container hero-layout">
+                    <div class="hero-text">
+                        <p class="greeting">İstanbul Esenyurt Üniversitesi</p>
+                        <h1>Bilgisayar Mühendisliği <em>öğrencisi</em>.</h1>
+                        <p class="intro-copy">
+                            Yazılım geliştirme, web arayüzleri ve temel bilgisayar bilimleri üzerine
+                            çalışıyorum. Öğrendiklerimi küçük projelerle pratiğe dökmeye özen gösteriyorum.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a href="#hakkimda" class="btn-warm">Hakkımda</a>
+                            <a href="#calismalarim" class="btn-outline">Projeler</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-visuals" aria-label="İstanbul ve çalışma masası fotoğrafları">
+                        <figure class="photo-frame main-photo">
+                            <img src="images/istanbul.jpg" alt="Günbatımında İstanbul ve Galata Kulesi silüeti">
+                            <figcaption>Galata, İstanbul</figcaption>
+                        </figure>
+
+                        <figure class="photo-frame inset-photo">
+                            <img src="images/kodlama.jpg" alt="Dizüstü bilgisayar ve çalışma notları">
+                            <figcaption>Çalışma masası</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Hakkımda Bölümü -->
+            <section id="hakkimda" class="section section-paper">
+                <div class="container">
+                    <div class="section-head">
+                        <span class="eyebrow">Hakkımda</span>
+                        <h2>Genel Bilgi</h2>
+                    </div>
+
+                    <div class="about-layout">
+                        <aside class="profile-note-card">
+                            <figure class="profile-photo-box">
+                                <img src="images/calisma.jpg" alt="Ahşap masada bilgisayarlar ve çalışma notları">
+                            </figure>
+                            <div class="note-content">
+                                <ul class="personal-notes">
+                                    <li><strong>Okul:</strong> İstanbul Esenyurt Üniversitesi</li>
+                                    <li><strong>Bölüm:</strong> Bilgisayar Mühendisliği</li>
+                                    <li><strong>Şehir:</strong> İstanbul</li>
+                                    <li><strong>Odak:</strong> Web &amp; Yazılım Geliştirme</li>
+                                </ul>
+                            </div>
+                        </aside>
+
+                        <div class="about-narrative">
+                            <p>
+                                İstanbul Esenyurt Üniversitesi Bilgisayar Mühendisliği bölümünde lisans
+                                eğitimime devam ediyorum. Üniversite sürecinde algoritma, veri yapıları,
+                                veritabanı ve nesne yönelimli programlama gibi temel alanlara odaklanıyorum.
+                            </p>
+                            <p>
+                                Derslerde gördüğüm teorik konuları evde kendi küçük denemelerimle
+                                pekiştirmeyi tercih ediyorum. Özellikle karmaşık olmayan, okunaklı
+                                kod yazmak ve sade web arayüzleri kurgulamak hoşuma gidiyor.
+                            </p>
+                            <p>
+                                Yeni araçlar deneyerek, dokümantasyon okuyarak ve karşılaştığım hataları
+                                çözerek her projede biraz daha düzenli çalışmaya gayret ediyorum.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Eğitim Bölümü -->
+            <section id="egitimlerim" class="section">
+                <div class="container">
+                    <div class="section-head">
+                        <span class="eyebrow">Eğitim</span>
+                        <h2>Eğitim Geçmişi</h2>
+                    </div>
+
+                    <div class="education-layout">
+                        <figure class="photo-frame edu-photo">
+                            <img src="images/egitim.jpg" alt="Üniversite kütüphanesi okuma salonu">
+                            <figcaption>Üniversite kütüphanesi</figcaption>
+                        </figure>
+
+                        <div class="edu-list">
+                            <article class="edu-item">
+                                <div class="edu-year">Lisans &bull; Devam Ediyor</div>
+                                <h3>İstanbul Esenyurt Üniversitesi</h3>
+                                <p class="edu-dept">Mühendislik ve Doğa Bilimleri Fakültesi &mdash; Bilgisayar Mühendisliği</p>
+                                <p>
+                                    Temel programlama, veri yapıları, algoritmalar, veritabanı yönetim
+                                    sistemleri, işletim sistemleri ve bilgisayar ağları dersleri.
+                                </p>
+                                <div class="chip-row">
+                                    <span>Veri Yapıları</span>
+                                    <span>Algoritmalar</span>
+                                    <span>Veritabanı</span>
+                                    <span>Web Programlama</span>
+                                    <span>İşletim Sistemleri</span>
+                                </div>
+                            </article>
+
+                            <article class="edu-item">
+                                <div class="edu-year">Bireysel Çalışmalar</div>
+                                <h3>Web Teknolojileri ve Uygulama Pratikleri</h3>
+                                <p class="edu-dept">HTML5, CSS3, C/C++, Python ve Git</p>
+                                <p>
+                                    Okul dışı zamanlarda sıfırdan sayfa düzenleri oluşturma, sürüm
+                                    kontrolü kullanma ve algoritma soruları çözme pratikleri.
+                                </p>
+                            </article>
+
+                            <article class="edu-item">
+                                <div class="edu-year">Lise &bull; Tamamlandı</div>
+                                <h3>Sayısal Alan Eğitimi</h3>
+                                <p class="edu-dept">Matematik ve Fen Bilimleri</p>
+                                <p>
+                                    Mühendislik eğitimi öncesindeki temel matematik ve analitik çalışma dönemi.
+                                </p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. İlgi Alanları Bölümü -->
+            <section id="ilgi-alanlarim" class="section section-paper">
+                <div class="container">
+                    <div class="section-head">
+                        <span class="eyebrow">İlgi Alanları</span>
+                        <h2>Odaklandığım Konular</h2>
+                    </div>
+
+                    <div class="interests-grid">
+                        <article class="interest-card">
+                            <span class="interest-tag">Arayüz</span>
+                            <h3>Web Tasarımı &amp; CSS</h3>
+                            <p>
+                                Kütüphanelere bağlı kalmadan yalnızca HTML ve CSS ile düzenli, hızlı ve
+                                her ekran boyutuna uyum sağlayan sayfalar oluşturmak.
+                            </p>
+                        </article>
+
+                        <article class="interest-card">
+                            <span class="interest-tag">Programlama</span>
+                            <h3>Algoritmalar ve Veri Yapıları</h3>
+                            <p>
+                                Problemleri adım adım parçalara ayırmak ve farklı veri yapılarının çözüm
+                                hızına olan etkisini incelemek.
+                            </p>
+                        </article>
+
+                        <article class="interest-card">
+                            <span class="interest-tag">Veri</span>
+                            <h3>Veritabanı Sistemleri</h3>
+                            <p>
+                                İlişkisel tabloları doğru kurgulamak, veri bütünlüğünü sağlamak ve SQL
+                                sorgularıyla çalışmak.
+                            </p>
+                        </article>
+
+                        <article class="interest-card">
+                            <span class="interest-tag">Sistem</span>
+                            <h3>Linux &amp; Geliştirici Araçları</h3>
+                            <p>
+                                Komut satırı üzerinden iş akışlarını yönetmek, Git kullanmak ve açık
+                                kaynaklı projelerin yapısını incelemek.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. Hobiler Bölümü -->
+            <section id="hobilerim" class="section">
+                <div class="container">
+                    <div class="section-head">
+                        <span class="eyebrow">Hobiler</span>
+                        <h2>Boş Zaman Uğraşları</h2>
+                    </div>
+
+                    <div class="hobbies-showcase">
+                        <div class="hobby-photos">
+                            <figure class="photo-frame">
+                                <img src="images/oyun.jpg" alt="Oyun kumandası ve mekanik klavye">
+                                <figcaption>Oyun &amp; ekipman</figcaption>
+                            </figure>
+                            <figure class="photo-frame">
+                                <img src="images/muzik.jpg" alt="Ahşap masa üzerinde kulaklık ve dizüstü bilgisayar">
+                                <figcaption>Müzik</figcaption>
+                            </figure>
+                        </div>
+
+                        <div class="hobby-cards">
+                            <article class="hobby-item">
+                                <h3>Bilgisayar &amp; Konsol Oyunları</h3>
+                                <p>
+                                    Boş vakitlerde arkadaşlarla rekabetçi veya hikâye odaklı oyunlar oynamak.
+                                </p>
+                            </article>
+
+                            <article class="hobby-item">
+                                <h3>Futbol &amp; Spor</h3>
+                                <p>
+                                    Maçları takip etmek, fırsat buldukça halı saha maçlarına çıkmak ve spor yapmak.
+                                </p>
+                            </article>
+
+                            <article class="hobby-item">
+                                <h3>Müzik Dinlemek</h3>
+                                <p>
+                                    Çalışırken ya da dinlenirken farklı tarzlarda çalma listeleri dinlemek.
+                                </p>
+                            </article>
+
+                            <article class="hobby-item">
+                                <h3>Dizi &amp; Film İzlemek</h3>
+                                <p>
+                                    Hafta sonları özellikle bilim kurgu, aksiyon ve polisiye yapımlar izlemek.
+                                </p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. Projeler Bölümü -->
+            <section id="calismalarim" class="section section-paper">
+                <div class="container">
+                    <div class="section-head">
+                        <span class="eyebrow">Projeler</span>
+                        <h2>Örnek Çalışmalar</h2>
+                    </div>
+
+                    <div class="projects-row">
+                        <article class="work-card">
+                            <span class="work-type">HTML5 &amp; CSS3</span>
+                            <h3>Kişisel Web Sayfası</h3>
+                            <p>
+                                JavaScript kullanmadan, yalnızca semantik HTML etiketleri ve modern CSS
+                                kurallarıyla hazırlanmış kişisel web sitesi.
+                            </p>
+                            <details class="work-notes">
+                                <summary>Detaylar</summary>
+                                <p>CSS Grid, Flexbox düzeni, açılır menü ve mobil uyumlu yerleşim.</p>
+                            </details>
+                        </article>
+
+                        <article class="work-card">
+                            <span class="work-type">C / C++</span>
+                            <h3>Ders &amp; Ortalama Takip Uygulaması</h3>
+                            <p>
+                                Ders kredileri ile vize/final notlarını alıp dönem ortalamasını hesaplayan
+                                ve dosyaya kaydeden konsol aracı.
+                            </p>
+                            <details class="work-notes">
+                                <summary>Detaylar</summary>
+                                <p>Veri yapıları, dosya okuma-yazma ve modüler fonksiyon kullanımı.</p>
+                            </details>
+                        </article>
+
+                        <article class="work-card">
+                            <span class="work-type">SQL</span>
+                            <h3>Kütüphane Veritabanı Modeli</h3>
+                            <p>
+                                Kitaplar, üyeler ve ödünç alma işlemlerini ilişkisel tablolarla
+                                modelleyen akademik veritabanı çalışması.
+                            </p>
+                            <details class="work-notes">
+                                <summary>Detaylar</summary>
+                                <p>Normalizasyon kuralları, anahtar ilişkileri ve temel SQL sorguları.</p>
+                            </details>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. Fotoğraflar -->
+            <section id="galeri" class="section">
+                <div class="container">
+                    <div class="section-head">
+                        <span class="eyebrow">Galeri</span>
+                        <h2>Fotoğraflar</h2>
+                    </div>
+
+                    <div class="album-grid">
+                        <figure class="album-card">
+                            <img src="images/istanbul.jpg" alt="İstanbul Galata Kulesi gün batımı">
+                            <figcaption>Galata, İstanbul</figcaption>
+                        </figure>
+                        <figure class="album-card">
+                            <img src="images/egitim.jpg" alt="Üniversite kütüphanesi">
+                            <figcaption>Kütüphane</figcaption>
+                        </figure>
+                        <figure class="album-card">
+                            <img src="images/oyun.jpg" alt="Oyun kumandası ve klavye">
+                            <figcaption>Oyun &amp; Ekipman</figcaption>
+                        </figure>
+                        <figure class="album-card">
+                            <img src="images/spor.jpg" alt="Gece ışıklandırılmış futbol stadyumu">
+                            <figcaption>Futbol</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 8. İletişim Bölümü -->
+            <section id="iletisim" class="section section-paper">
+                <div class="container">
+                    <div class="contact-layout">
+                        <div class="contact-intro">
+                            <span class="eyebrow">İletişim</span>
+                            <h2>Ulaşım Bilgileri</h2>
+                            <p>
+                                Projeler, staj veya teknik konular için e-posta ya da aşağıdaki
+                                bağlantılar üzerinden ulaşabilirsiniz.
+                            </p>
+
+                            <ul class="contact-details">
+                                <li>
+                                    <span>E-posta</span>
+                                    <a href="mailto:abdullah.dulger@ornekmail.com">abdullah.dulger@ornekmail.com</a>
+                                </li>
+                                <li>
+                                    <span>Bağlantılar</span>
+                                    <div class="contact-links">
+                                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <form class="letter-form" action="mailto:abdullah.dulger@ornekmail.com" method="post" enctype="text/plain">
+                            <h3>Mesaj Gönder</h3>
+                            <div class="field">
+                                <label for="ad-soyad">Adınız Soyadınız</label>
+                                <input type="text" id="ad-soyad" name="ad" placeholder="Adınız" required>
+                            </div>
+                            <div class="field">
+                                <label for="eposta">E-posta Adresiniz</label>
+                                <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
+                            </div>
+                            <div class="field">
+                                <label for="mesaj">Mesajınız</label>
+                                <textarea id="mesaj" name="mesaj" rows="4" placeholder="Mesajınız..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn-warm btn-submit">Gönder</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Alt Bilgi -->
+        <footer class="site-footer">
+            <div class="container footer-row">
+                <p>İstanbul Esenyurt Üniversitesi &bull; Bilgisayar Mühendisliği</p>
+                <p class="footer-right">
+                    <span>&copy; 2026</span>
+                    <a href="#anasayfa">Yukarı Çık &uarr;</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
